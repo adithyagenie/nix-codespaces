@@ -1,6 +1,7 @@
 {
   "name": "Nix env",
-  "image": "mcr.microsoft.com/devcontainers/universal:6-linux",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu",
+  "remoteUser": "vscode",
   "features": {
     "ghcr.io/devcontainers/features/nix:1": {
       "multiUser": false,
