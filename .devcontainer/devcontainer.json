@@ -8,6 +8,9 @@
       "packages": "nixpkgs.nil,nixpkgs.nixfmt",
       "useAttributePath": true,
       "extraNixConfig": "experimental-features = nix-command flakes,sandbox = true"
+    },
+    "ghcr.io/devcontainers/features/sshd:1": {
+        "version": "latest"
     }
   },
   "postCreateCommand": "sudo apt-get install -y acl",
